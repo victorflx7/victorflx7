@@ -23,9 +23,4 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="45" alt="firebase logo" />
     <img width="12" />
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="45" alt="sqlserver logo" />
-  
-## 📊Stats
-
-<div align="left">
-  <img src="https://streak-stats.demolab.com?user=victorflx7&locale=en&mode=daily&theme=gotham&hide_border=false&border_radius=5&order=3" height="195" alt="streak graph"/>
 </div>
