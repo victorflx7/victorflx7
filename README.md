@@ -1,26 +1,63 @@
-## Hey everyone! I'm Victor 👋
 
-## 🌐Social Media
-<div align="left">
-  </a>
-  <a href="mailto:victorsantosflx@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="47" height="35" alt="gmail logo"/>
-  </a>
-</div>
+# 👨‍💻 Victor Santos Matos
 
-## 💻Techs
-<div align="left">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" alt="html5 logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" alt="css3 logo"  />
-    <img width="12" />
-    <img src="https://skillicons.dev/icons?i=js" height="45" alt="javascript logo"  />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="45" alt="react logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="45" alt="csharp logo"/>
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="45" alt="firebase logo" />
-    <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" height="45" alt="sqlserver logo" />
-</div>
+**Computer Engineering Student | Software Development | Fatec & Bragança Polytechnic University**
+
+I'm Victor Santos Matos, a Multiplatform Software Development student at Fatec, currently participating in an academic exchange program at Bragança Polytechnic University (UPB), Portugal, where I'm studying Computer Engineering.
+
+I'm interested in software development, web applications, and technologies that can solve real-world problems. I have knowledge of JavaScript, React, Python, C#, SQL, and Firebase, as well as web interface development, database integration, and version control using Git and GitHub.
+
+I'm constantly looking to improve my technical skills, strengthen my problem-solving abilities, and expand my knowledge of technology while keeping up with trends and tools in software development.
+
+📍 Bragança, Portugal  
+💼 [LinkedIn](https://www.linkedin.com/in/victor-matos-3b7806337/)  
+
+---
+
+## 💻 Languages & Technologies
+
+**Programming Languages**
+
+JavaScript · TypeScript · Python · C# · SQL
+
+**Web Development**
+
+React · Vite · HTML5 · CSS3 · Tailwind CSS
+
+**Tools & Technologies**
+
+Git · GitHub · Firebase · Visual Studio Code · Visual Studio
+
+---
+
+## 🚀 Core Skills
+
+- Web application development using React and JavaScript.
+- Responsive user interface development with HTML, CSS, and Tailwind CSS.
+- Application development using Vite.
+- Integration with Firebase Authentication and Cloud Firestore.
+- SQL database management and queries.
+- Programming logic and problem-solving using Python and C#.
+- Version control and collaborative development using Git and GitHub.
+- Knowledge of software development principles and computer engineering.
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=victorflx7&show_icons=true&theme=tokyonight&hide_border=true&locale=en)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=victorflx7&layout=compact&theme=tokyonight&hide_border=true&locale=en)
+
+---
+
+## 🌎 Languages
+
+- 🇧🇷 Portuguese — Native
+- 🇬🇧 English — Advanced
+- 🇪🇸 Spanish — Beginner to Intermediate
+- 🇫🇷 French — Beginner
+
+---
+
+**"Small steps, great achievements."** 🚀
