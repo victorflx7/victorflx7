@@ -45,9 +45,20 @@ Git · GitHub · Firebase · Visual Studio Code · Visual Studio
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=victorflx7&show_icons=true&theme=tokyonight&hide_border=true&locale=en)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=victorflx7&layout=compact&theme=tokyonight&hide_border=true&locale=en)
+<div>
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=victorflx7&show_icons=true&theme=tokyonight&hide_border=true&locale=en"
+    height="180"
+    alt="GitHub Stats"
+    style="display: inline-block;"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=victorflx7&layout=compact&theme=tokyonight&hide_border=true&locale=en"
+    height="180"
+    alt="Top Languages"
+    style="display: inline-block;"
+  />
+</div>
 
 ---
 
