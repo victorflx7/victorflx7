@@ -37,7 +37,7 @@ Git · GitHub · Firebase · Visual Studio Code · Visual Studio
 - Application development using Vite.
 - Integration with Firebase Authentication and Cloud Firestore.
 - SQL database management and queries.
-- Programming logic and problem-solving using Python and C#.
+- Programming logic and problem-solving using C#.
 - Version control and collaborative development using Git and GitHub.
 - Knowledge of software development principles and computer engineering.
 
