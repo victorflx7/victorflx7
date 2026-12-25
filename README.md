@@ -5,7 +5,7 @@
 
 I'm Victor Santos Matos, a Multiplatform Software Development student at Fatec, currently participating in an academic exchange program at Bragança Polytechnic University (UPB), Portugal, where I'm studying Computer Engineering.
 
-I'm interested in software development, web applications, and technologies that can solve real-world problems. I have knowledge of JavaScript, React, Python, C#, SQL, and Firebase, as well as web interface development, database integration, and version control using Git and GitHub.
+I'm interested in software development, web applications, and technologies that can solve real-world problems. I have knowledge of JavaScript, React, C#, SQL, and Firebase, as well as web interface development, database integration, and version control using Git and GitHub.
 
 I'm constantly looking to improve my technical skills, strengthen my problem-solving abilities, and expand my knowledge of technology while keeping up with trends and tools in software development.
 
@@ -18,7 +18,7 @@ I'm constantly looking to improve my technical skills, strengthen my problem-sol
 
 **Programming Languages**
 
-JavaScript · TypeScript · Python · C# · SQL
+JavaScript · TypeScript · C# · SQL
 
 **Web Development**
 
